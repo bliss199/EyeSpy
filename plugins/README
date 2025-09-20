@@ -1,0 +1,3 @@
+This script right here installs my (Bea's) custom version of react-native-vision-camera which has been patched to support depth streaming.
+
+It then splices together the custom version of react-native-vision-camera with the original version of react-native-vision-camera to preserve build artifacts and other files that are not present in the custom version.

@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "postinstall": "cpx './node_modules/react-native-vision-camera/package/ios/**/*' ../node_modules/react-native-vision-camera/ios"
+  },
+  "dependencies": {
+    "cpx": "^1.5.0",
+    "rimraf": "^6.0.1",
+    "react-native-vision-camera": "Q-Bea/react-native-vision-camera#take2"
+  }
+}
